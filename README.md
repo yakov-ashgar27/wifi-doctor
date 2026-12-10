@@ -188,6 +188,11 @@ Every threshold lives in [`backend/app/config.py`](backend/app/config.py), and e
 
 ## Quickstart
 
+**Try it in the browser, nothing to install:** [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/yakov-ashgar27/wifi-doctor?quickstart=1)  
+The whole stack builds and starts by itself (first time: about 3-5 minutes), and the dashboard opens in a new tab. A Codespace runs in the cloud and has no Wi-Fi radio, so switch on **Chaos mode** in the dashboard to watch each diagnosis.
+
+**Or run it on your own machine:**
+
 ### Option A: Docker Compose (one command)
 
 ```bash
