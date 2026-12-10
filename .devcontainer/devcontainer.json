@@ -1,0 +1,14 @@
+{
+  "name": "WiFi-Doctor",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "hostRequirements": { "cpus": 2, "memory": "4gb" },
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "forwardPorts": [3088, 8088],
+  "portsAttributes": {
+    "3088": { "label": "WiFi-Doctor dashboard", "onAutoForward": "openBrowser" },
+    "8088": { "label": "API (OpenAPI at /docs)", "onAutoForward": "silent" }
+  }
+}
