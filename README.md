@@ -6,6 +6,8 @@
 
 It finds the layer where your network is failing and tells you how to fix it.
 
+**▶ [Live demo in your browser](https://yakov-ashgar27.github.io/demo/wifi-doctor/)**: the real RCA engine, ported to TypeScript, on a simulated home network. Try the chaos buttons and the bufferbloat test.
+
 [![CI](https://github.com/yakov-ashgar27/wifi-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/yakov-ashgar27/wifi-doctor/actions/workflows/ci.yml)
 ![Tests](https://img.shields.io/badge/tests-65%20passing-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
